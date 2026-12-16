@@ -6,3 +6,6 @@ dist/
 !.env.example
 *.log
 .DS_Store
+
+# Respaldos de la BD del VPS
+deploy/backups/
